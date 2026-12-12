@@ -1,0 +1,74 @@
+===== SYSTEM INFORMATION REPORT =====
+===== Current User =====
+nabil
+===== Date and Time =====
+Fri Dec 11 19:54:00 EET 2026
+===== Hostname =====
+Bolbol
+===== Current Directory =====
+/home/nabil/OS_Project/Subproject1
+===== Disk Space =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.7G     0  3.7G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.7G  4.0K  3.7G   1% /mnt/wsl
+drivers         448G  192G  257G  43% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.5G  954G   1% /
+none            3.7G  332K  3.7G   1% /mnt/wslg
+none            3.7G     0  3.7G   0% /usr/lib/wsl/lib
+rootfs          3.7G  2.7M  3.7G   1% /init
+none            3.7G  852K  3.7G   1% /run
+none            3.7G     0  3.7G   0% /run/lock
+none            3.7G     0  3.7G   0% /run/shm
+none            3.7G  100K  3.7G   1% /mnt/wslg/versions.txt
+none            3.7G  100K  3.7G   1% /mnt/wslg/doc
+C:\             448G  192G  257G  43% /mnt/c
+snapfuse         21M   21M     0 100% /snap/astral-uv/1781
+snapfuse         18M   18M     0 100% /snap/astral-uv/1864
+snapfuse         67M   67M     0 100% /snap/core24/1643
+snapfuse         51M   51M     0 100% /snap/snapd/27738
+snapfuse         33M   33M     0 100% /snap/snapd/28332
+tmpfs           756M   20K  756M   1% /run/user/1000
+snapfuse         67M   67M     0 100% /snap/core24/2322
+===== Memory Information =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       588Mi       6.7Gi       4.1Mi       265Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+===== Running Processes =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  22136 12388 ?        Ss   00:57   0:08 /sbin/init
+root           2  0.0  0.0   3120  2048 ?        Sl   00:57   0:00 /init
+root           6  0.0  0.0   3120  1792 ?        Sl   00:57   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          42  0.0  0.2  50452 16128 ?        S<s  00:57   0:09 /usr/lib/systemd/systemd-journald
+root          91  0.0  0.0  25416  6528 ?        Ss   00:57   0:21 /usr/lib/systemd/systemd-udevd
+root         108  0.0  0.0 152940  1540 ?        Ssl  00:57   0:00 snapfuse /var/lib/snapd/snaps/astral-uv_1781.snap /snap/astral-uv/1781 -o ro,nodev,allow_other,suid
+root         109  0.0  0.0 153072  1540 ?        Ssl  00:57   0:00 snapfuse /var/lib/snapd/snaps/astral-uv_1864.snap /snap/astral-uv/1864 -o ro,nodev,allow_other,suid
+root         118  0.0  0.0 153072  1540 ?        Ssl  00:57   0:00 snapfuse /var/lib/snapd/snaps/core24_1643.snap /snap/core24/1643 -o ro,nodev,allow_other,suid
+root         122  0.0  0.0 152940  1540 ?        Ssl  00:57   0:00 snapfuse /var/lib/snapd/snaps/snapd_27738.snap /snap/snapd/27738 -o ro,nodev,allow_other,suid
+root         124  0.0  0.1 451996 11512 ?        Ssl  00:57   0:02 snapfuse /var/lib/snapd/snaps/snapd_28332.snap /snap/snapd/28332 -o ro,nodev,allow_other,suid
+systemd+     156  0.0  0.1  21340 11776 ?        Ss   00:57   0:00 /usr/lib/systemd/systemd-resolved
+systemd+     157  0.0  0.0  91036  7552 ?        Ssl  00:57   0:02 /usr/lib/systemd/systemd-timesyncd
+root         223  0.0  0.0   4240  2688 ?        Ss   00:57   0:00 /usr/sbin/cron -f -P
+message+     224  0.0  0.0   9640  4864 ?        Ss   00:57   0:02 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         234  0.0  0.5 2372508 43816 ?       Ssl  00:57   0:21 /snap/snapd/current/usr/lib/snapd/snapd
+root         237  0.0  0.1  17972  8448 ?        Ss   00:57   0:01 /usr/lib/systemd/systemd-logind
+syslog       255  0.0  0.0 222516  5504 ?        Ssl  00:57   0:00 /usr/sbin/rsyslogd -n -iNONE
+root         260  0.0  0.0   3164  2048 hvc0     Ss+  00:57   0:00 /sbin/agetty -o -p -- \u --noclear --keep-baud - 115200,38400,9600 vt220
+root         263  0.0  0.0   3120  1920 tty1     Ss+  00:57   0:00 /sbin/agetty -o -p -- \u --noclear - linux
+root         272  0.0  0.2 107056 22656 ?        Ssl  00:57   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         406  0.0  0.0   6828  4352 pts/1    Ss   00:57   0:00 /bin/login -f
+nabil        452  0.0  0.1  20388 11264 ?        Ss   00:57   0:00 /usr/lib/systemd/systemd --user
+nabil        454  0.0  0.0  21164  3516 ?        S    00:57   0:00 (sd-pam)
+nabil        479  0.0  0.0   6080  5120 pts/1    S+   00:57   0:00 -bash
+root         955  0.0  0.0   3136   900 ?        Ss   01:25   0:00 /init
+root         956  0.0  0.0   3136  1292 ?        S    01:25   0:09 /init
+nabil        962  0.0  0.0   6208  5248 pts/2    Ss+  01:25   0:01 -bash
+root        3326  0.0  0.0   3136   900 ?        Ss   09:10   0:00 /init
+root        3327  0.0  0.0   3136  1164 ?        S    09:10   0:00 /init
+nabil       3329  0.0  0.0   6208  5376 pts/0    Ss   09:10   0:00 -bash
+root        4782  0.0  0.0 153072  1540 ?        Ssl  13:47   0:00 snapfuse /var/lib/snapd/snaps/core24_2322.snap /snap/core24/2322 -o ro,nodev,allow_other,suid
+root        4905  0.0  0.0   3136   900 ?        Ss   14:00   0:00 /init
+root        4906  0.0  0.0   3136  1036 ?        S    14:00   0:00 /init
+nabil       4911  0.0  0.0   6208  5248 pts/3    Ss+  14:00   0:00 -bash
+nabil       6752 40.0  0.0   4760  3456 pts/0    S+   19:54   0:00 bash System_information4.sh
+nabil       6766  0.0  0.0   8292  4224 pts/0    R+   19:54   0:00 ps aux
+nabil       6767  0.0  0.0   3140  1664 pts/0    S+   19:54   0:00 tee -a /home/nabil/OS_Project/reports/system_report.txt

@@ -1,0 +1,8 @@
+===== BACKUP AND RESTORE REPORT =====
+===== BACKUP AND RESTORE REPORT =====
+===== BACKUP AND RESTORE REPORT =====
+Restore failed: No backups available!
+Backup created: /home/nabil/OS_Project/Backups/backup_2026-12-12_14-04-37.tar.gz
+===== BACKUP AND RESTORE REPORT =====
+Restored: Test_Management/file2.txt from /home/nabil/OS_Project/Backups/backup_2026-12-12_14-04-37.tar.gz
+===== BACKUP AND RESTORE REPORT =====

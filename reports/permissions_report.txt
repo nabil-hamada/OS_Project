@@ -1,0 +1,41 @@
+===== PERMISSIONS AND USER/GROUP REPORT =====
+
+Date: Fri Dec 11 02:34:22 EET 2026
+
+===== File Permissions =====
+-rw-r----- 1 nabil nabil 33 Dec 11 02:02 /home/nabil/OS_Project/Permissions_Test/test_file.txt
+drwxr-x--- 2 nabil nabil 4096 Dec 11 02:02 /home/nabil/OS_Project/Permissions_Test/test_directory
+
+===== Stat Information =====
+  File: /home/nabil/OS_Project/Permissions_Test/test_file.txt
+  Size: 33        	Blocks: 8          IO Block: 4096   regular file
+Device: 8,48	Inode: 12943       Links: 1
+Access: (0640/-rw-r-----)  Uid: ( 1000/   nabil)   Gid: ( 1000/   nabil)
+Access: 2026-12-11 02:02:47.911758985 +0200
+Modify: 2026-12-11 02:02:47.911758985 +0200
+Change: 2026-12-11 02:34:22.394305936 +0200
+ Birth: 2026-12-11 02:02:47.911758985 +0200
+
+===== User Information =====
+nabil
+uid=1000(nabil) gid=1000(nabil) groups=1000(nabil),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),1001(docker)
+nabil adm cdrom sudo dip plugdev users docker
+
+===== User Account =====
+nabil:x:1000:1000:,,,:/home/nabil:/bin/bash
+
+===== Group Information =====
+nabil:x:1000:
+
+===== Permission Explanation =====
+640 = Owner read/write, group read, others none
+750 = Owner read/write/execute, group read/execute, others none
+
+===== Administration Commands =====
+sudo useradd username
+sudo groupadd groupname
+sudo usermod -aG groupname username
+id username
+getent group groupname
+
+No system users or groups were modified.
