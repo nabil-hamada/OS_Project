@@ -6,3 +6,4 @@ num2=3
 result=$((num1 * num2))
 
 echo "Result = $result"
+echo "after update"
