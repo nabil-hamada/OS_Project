@@ -1,0 +1,6 @@
+2026-12-15 00:38:25 - Directory created: demo_dir
+2026-12-15 00:38:25 - File created: demo_file.txt
+2026-12-15 00:38:25 - Search completed: demo_file.txt
+2026-12-15 00:38:25 - System information displayed
+2026-12-15 00:38:25 - Backup created: /tmp/os-project-home/OS_Project/Backups/menu_backup_2026-12-15_00-38-25.tar.gz
+2026-12-15 00:38:25 - Program closed
