@@ -173,3 +173,4 @@ echo "$REPORT"
 
 echo
 echo "Script completed successfully."
+
