@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # Script 4: System Information Report
