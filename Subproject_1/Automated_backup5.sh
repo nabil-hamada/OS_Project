@@ -1,5 +1,3 @@
-GNU nano 8.7.1                                                                                                                                                                                                                                                                                                                                                                                                                                                     5_Automated_backup.sh                                                                                                                                                                                                                                                                                                                                                                                                                                                              
-
 #!/bin/bash
 
 # Script 5: Backup and Restore
