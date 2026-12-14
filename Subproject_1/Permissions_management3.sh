@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # Script 3: Permissions and User/Group Management
@@ -174,4 +173,3 @@ echo "$REPORT"
 
 echo
 echo "Script completed successfully."
-
