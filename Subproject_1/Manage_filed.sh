@@ -123,7 +123,7 @@ delete_test_file() {
     test_file="$SOURCE/test_to_delete.txt"
 
     if [ -f "$test_file" ]; then
-        read -p "Are you sure you want to Manage_filed.shdelete the test file? (y/n): " confirm
+        read -p "Are you sure you want to delete the test file? (y/n): " confirm
 
         if [ "$confirm" = "y" ]; then
             rm "$test_file"
