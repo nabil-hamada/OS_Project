@@ -170,7 +170,8 @@ file_information() {
         stat "$file_path"
     else
         echo "File not found!"
-    fi    cd "$PROJECT" || return
+    fi
+    cd "$PROJECT" || return
 }
 
 # Main menu
