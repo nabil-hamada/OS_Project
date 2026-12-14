@@ -87,8 +87,11 @@ system_info() {
 create_backup() {
     SOURCE="$PROJECT/Test_Management"
 
-    if [ ! -d "$SOURCE" ]; then echo "Source directory does not exist!" log_message "Backup failed: source directory missing" 
-    return fi
+    if [ ! -d "$SOURCE" ]; then 
+       echo "Source directory does not exist!" 
+       log_message "Backup failed: source directory missing" 
+       return 
+    fi
 
     BACKUP="menu_backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz"
     BACKUP_PATH="$BACKUP_DIR/$BACKUP"
