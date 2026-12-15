@@ -45,7 +45,7 @@ run_command "Disk Space" df -h
 run_command "Memory Information" free -h
 
 # Running processes
-run_command "Running Processes" ps aux
+run_command "Running Processes" ps 
  
 
 
