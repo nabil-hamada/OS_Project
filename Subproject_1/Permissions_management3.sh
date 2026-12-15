@@ -3,7 +3,7 @@
 
 # Script 3: Permissions and User/Group Management
 
-#set -u
+
 
 PROJECT_DIR="$HOME/OS_Project/Permissions_Test"
 REPORT="$HOME/OS_Project/reports/permissions_report.txt"
