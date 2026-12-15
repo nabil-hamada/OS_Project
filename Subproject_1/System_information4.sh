@@ -3,7 +3,7 @@
 
 # Script 4: System Information Report
 
-#set -u
+
 
 REPORT="$HOME/OS_Project/reports/system_report.txt"
 
