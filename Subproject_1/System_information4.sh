@@ -25,17 +25,7 @@ run_command() {
 
 echo "===== System Information Report ====="
 
-# Current user
-run_command "Current User" whoami
 
-# Current date and time
-run_command "Date and Time" date
-
-# Computer hostname
-run_command "Hostname" hostname
-
-# Current directory
-run_command "Current Directory" pwd
 # Current user
 run_command "Current User" whoami
 
