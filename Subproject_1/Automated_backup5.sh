@@ -39,9 +39,7 @@ create_backup() {
             counter=$((counter + 1))
         done
 
-        if tar -czf "$BACKUP_PATH" \
-            -C "$(dirname "$SOURCE")" \
-            "$(basename "$SOURCE")"; then
+        if tar -czf "$BACKUP_PATH"  -C "$(dirname "$SOURCE")"   "$(basename "$SOURCE")"; then
 
             echo "Backup created successfully!"
             echo "$BACKUP_PATH"
