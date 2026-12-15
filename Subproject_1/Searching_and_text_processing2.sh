@@ -9,7 +9,7 @@ REPORT="$HOME/OS_Project/reports/search_report.txt"
 
 mkdir -p "$PROJECT_DIR" "$HOME/OS_Project/reports"
 
-echo "===== Searching and Text Processing ====="
+echo "=====> Searching and Text Processing <====="
 
 # Create sample text files
 printf "Linux is an operating system.\nLinux is powerful.\nBash is used in Linux.\nOperating systems manage hardware.\n" > "$PROJECT_DIR/file1.txt"
@@ -111,7 +111,7 @@ sort "$PROJECT_DIR/file1.txt" | uniq -c
 echo
 echo "===== Word Count ====="
 
-wc "$PROJECT_DIR/file1.txt"
+wc "$PROJECT_DIR/file1.txt"      #word count
 
 {
     echo "===== Word Count ====="
