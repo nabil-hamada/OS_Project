@@ -41,7 +41,7 @@ show_structure() {
     echo
     echo "===== DIRECTORY STRUCTURE ====="
 
-    find "$PROJECT" -print
+    find "$PROJECT" 
 }
 
 # Copy a file
