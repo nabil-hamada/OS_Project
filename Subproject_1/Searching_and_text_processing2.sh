@@ -135,7 +135,7 @@ grep -c "Linux" "$PROJECT_DIR"/*.txt
 echo
 echo "===== Count text files ====="
 
-find "$PROJECT_DIR" -name "*.txt" | wc -l
+find "$PROJECT_DIR" -name "*.txt" | wc -l#count file element
 
 {
     echo "===== Count text files ====="
